@@ -15,7 +15,7 @@ services:
         sync: false
       - key: DB_PASSWORD
         sync: false
-      - key: SPRING_DATASOURCE_HIKARI_CONNECTION_TIMEOUT
+      - key: SPRING_DATASOURCE_HIKARI_CONNECTIONTIMEOUT
         value: "12000"
       - key: INITIALIZE_SCHEMA
         value: "false"

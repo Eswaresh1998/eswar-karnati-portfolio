@@ -17,7 +17,7 @@ From the repository root, run `mvn -f backend/pom.xml test` with Maven 3.9+ and 
 | DB_USER and DB_PASSWORD | Database writer credentials |
 | INITIALIZE_SCHEMA | Set to `false` when the table already exists |
 | PORTFOLIO_ORIGINS | Comma-separated, exact frontend origins including https |
-| SPRING_DATASOURCE_HIKARI_CONNECTION_TIMEOUT | Set to `12000` milliseconds to allow time for a suspended database to wake |
+| SPRING_DATASOURCE_HIKARI_CONNECTIONTIMEOUT | Set to `12000` milliseconds to allow time for a suspended database to wake |
 | SMTP_TO | Owner's notification address |
 | RESEND_API_KEY | Optional sending key, stored only in the service environment |
 | RESEND_FROM | A verified sender address, or `onboarding@resend.dev` for delivery to the same Resend account's email |
