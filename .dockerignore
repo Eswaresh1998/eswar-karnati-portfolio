@@ -1,0 +1,6 @@
+# Only the API production sources and build definition belong in the image.
+**
+!backend/pom.xml
+!backend/src/main/java/**/*.java
+!backend/src/main/resources/application.properties
+!backend/src/main/resources/schema.sql

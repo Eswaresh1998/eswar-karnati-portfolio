@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS portfolio_inquiries (
+    id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+    inquiry_type VARCHAR(16) NOT NULL CHECK (inquiry_type IN ('freelance', 'mentorship')),
+    name VARCHAR(100) NOT NULL CHECK (CHAR_LENGTH(TRIM(name)) > 0),
+    email VARCHAR(254) NOT NULL,
+    message VARCHAR(3000) NOT NULL CHECK (CHAR_LENGTH(TRIM(message)) >= 10),
+    created_at TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

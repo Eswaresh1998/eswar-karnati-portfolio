@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: eswar-karnati-api
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      # Use a PostgreSQL JDBC URL with TLS and keep the credentials separate.
+      - key: DB_URL
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: SPRING_DATASOURCE_HIKARI_CONNECTION_TIMEOUT
+        value: "12000"
+      - key: INITIALIZE_SCHEMA
+        value: "false"
+      - key: DEFER_SCHEMA
+        value: "true"
+      - key: PORTFOLIO_ORIGINS
+        value: "https://eswarkarnati.com,https://www.eswarkarnati.com"
+      - key: RESEND_API_KEY
+        sync: false
+      - key: RESEND_FROM
+        value: onboarding@resend.dev
+      - key: SMTP_TO
+        sync: false
